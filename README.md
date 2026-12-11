@@ -98,11 +98,11 @@ currently_obsessed_with:
 
 ---
 
-### 📊 Live GitHub Stats *(Self-Hosted on AniFlix Cloud)*
+### 📊 Live Telemetry & Codebase Stack *(Self-Hosted on AniFlix Cloud)*
 
 <div align="center">
-  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=stats&v=3" alt="Aryan's GitHub Stats" />
-  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=langs&v=3" alt="Top Languages" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=stats&v=4" alt="AniFlix Cloud & GitHub Telemetry" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=langs&v=4" alt="Production Codebase Stack" />
 </div>
 
 ---
