@@ -2,7 +2,7 @@
 
 <!-- Bespoke Itachi Mangekyo Sharingan Tsukuyomi Animated Banner (Blood Moon + Spinning Mangekyo + Flapping Crows) -->
 <a href="https://aniflixstream.xyz">
-  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg?v=7" width="100%" alt="Aryan Raut — Itachi Mangekyo Sharingan Animated Banner" />
+  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg?v=8" width="100%" alt="Aryan Raut — Itachi Mangekyo Sharingan Animated Banner" />
 </a>
 
 <br />
