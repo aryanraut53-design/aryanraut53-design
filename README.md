@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Bespoke Itachi Tsukuyomi Animated Banner (Blood Moon + Spinning Sharingan + Flying Crows) -->
+<!-- Bespoke Itachi Mangekyo Sharingan Tsukuyomi Animated Banner (Blood Moon + Spinning Mangekyo + Flapping Crows) -->
 <a href="https://aniflixstream.xyz">
-  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg" width="100%" alt="Aryan Raut — Itachi Tsukuyomi Animated Banner" />
+  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg?v=2" width="100%" alt="Aryan Raut — Itachi Mangekyo Sharingan Animated Banner" />
 </a>
 
 <br />
@@ -80,11 +80,11 @@ obsessions:
 
 ---
 
-### 📊 Live GitHub Stats
+### 📊 Live GitHub Stats *(Self-Hosted on AniFlix Cloud)*
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aryanraut53-design&show_icons=true&bg_color=0b0d14&title_color=ef4444&icon_color=facc15&text_color=e2e8f0&border_color=3f1d24&hide_border=false" alt="Aryan's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanraut53-design&layout=compact&bg_color=0b0d14&title_color=ef4444&text_color=e2e8f0&border_color=3f1d24&hide_border=false" alt="Top Languages" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=stats&v=2" alt="Aryan's GitHub Stats" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=langs&v=2" alt="Top Languages" />
 </div>
 
 ---
