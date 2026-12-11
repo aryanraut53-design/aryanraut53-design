@@ -2,7 +2,7 @@
 
 <!-- Bespoke Itachi Mangekyo Sharingan Tsukuyomi Animated Banner (Blood Moon + Spinning Mangekyo + Flapping Crows) -->
 <a href="https://aniflixstream.xyz">
-  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg?v=2" width="100%" alt="Aryan Raut — Itachi Mangekyo Sharingan Animated Banner" />
+  <img src="https://aniflixstream.xyz/assets/img/itachi_profile_banner.svg?v=3" width="100%" alt="Aryan Raut — Itachi Mangekyo Sharingan Animated Banner" />
 </a>
 
 <br />
@@ -26,20 +26,38 @@
 
 ---
 
-### 🐦‍⬛ About Me — Who's Behind the Terminal?
+### 🐦‍⬛ About Me — Built Different, Thinking Further
 
 ```yaml
 name: Aryan Raut
 age: 18 (Class 11 Student, Nepal 🇳🇵)
-style: "Learn by building real production systems — not memorizing textbooks."
+based_in: Nepal
+identity: "Student. Builder. Out-of-the-box thinker."
+operating_system: "Curiosity over comfort"
+mission: "Build things that feel impossible until they are running."
+approach: "Think differently. Learn relentlessly. Deploy quietly."
 flagship_project: "AniFlix (https://aniflixstream.xyz)"
 infrastructure: "2x Oracle Cloud Linux VMs + Cloudflare WAF + 11 Live Subdomains ($0/mo)"
-obsessions:
+style: "Learn by building real production systems — not memorizing textbooks."
+currently_obsessed_with:
   - Distributed Cloud Architecture & Zero-Cost Scaling
   - Real-Time WebSockets & Hybrid WebRTC Screen Broadcasting
   - Linux Administration, Nginx, Private DNS (DoT/DoH) & Security
-  - Anime (Itachi Uchiha 🐦‍⬛🔥)
+  - Anime, storytelling, and the discipline of Itachi Uchiha 🐦‍⬛🔥
 ```
+
+> I am Aryan Raut — a student from Nepal who refuses to wait for permission to build.
+>
+> I do not chase attention. I chase difficult problems, unfamiliar territory, and the
+> quiet satisfaction of making an idea work in the real world. While others study the
+> limits of what already exists, I look for the gap nobody thought to fill.
+>
+> My mindset is simple: learn fast, think sideways, build from zero, and ship what
+> people said was too ambitious. I turn limited resources into working systems, late
+> nights into infrastructure, and curiosity into something people can actually use.
+>
+> There is no shortcut I am waiting for. I am building my own path — one server, one
+> strange idea, and one impossible-looking problem at a time.
 
 ---
 
@@ -83,8 +101,8 @@ obsessions:
 ### 📊 Live GitHub Stats *(Self-Hosted on AniFlix Cloud)*
 
 <div align="center">
-  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=stats&v=2" alt="Aryan's GitHub Stats" />
-  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=langs&v=2" alt="Top Languages" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=stats&v=3" alt="Aryan's GitHub Stats" />
+  <img height="185" src="https://card.aniflixstream.xyz/gh_stats.php?user=aryanraut53-design&type=langs&v=3" alt="Top Languages" />
 </div>
 
 ---
